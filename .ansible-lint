@@ -4,4 +4,5 @@ skip_list:
   - deprecated-module
 
 exclude_paths:
-  - molecule/
+  - molecule/*/inventory.yml
+  - molecule/default/verify_sysctl_file.yml

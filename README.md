@@ -6,6 +6,7 @@ Role for handling `/etc/sysctl.d/*.conf` files. Applies new sysctl setting on ru
 Version
 -------
 
+* `4.0.1` --- Added support for ansible 2.22
 * `4.0.0` --- Added support for ubuntu 26.04, removed support for ubuntu 20.04
 * `3.1.1` --- Updated molecule test setup
 * `3.1.0` --- Added support for RHEL10. The role now supports os_family = redhat.
